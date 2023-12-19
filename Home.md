@@ -1,0 +1,1 @@
+The SRM (Supplier Relationship Management) project for Android and iOS platforms is an innovative system that facilitates effective work with analytical records regarding the activities of employees. The application provides a user-friendly interface for interacting with data, including storing and analyzing workflow records.
